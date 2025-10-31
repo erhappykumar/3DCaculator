@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+   <!-- <script src="script.js" defer></script>
+     <link rel="stylesheet" href="style.css"> -->
+     <!-- <link rel="stylesheet" href="style.css">  -->
+     
+     
+     <style>body{width:97vw;height:90vh;background-color: rgb(24, 16, 16);}
+       </style>
+  </head>
+  <body>   
+   
+     
+    <div class="container"></div>
+ 
+     <div class="cube">
+       <div class="face front">Front</div>
+       <!-- <div class="face back">Back</div>
+       <div class="face right">Right</div>
+       <div class="face left">Left</div> -->
+       <div class="face top container">Top</div>
+       <!-- <div class="face bottom">Bottom</div> -->
+     </div>
+     <style>
+       .cube {
+         position: relative;
+         width: 120px;
+         height: 120px;
+          top:5vw;left: -30vw;
+         transform-style: preserve-3d;
+         /* transform: rotateX(-30deg) rotateY(-30deg); */
+           transform: rotateX(-60deg) rotateY(30deg);
+         /* animation: rotateCube 6s infinite linear; */
+         margin: 40px auto;
+       }
+       
+       .cube .face {
+         position: absoluteg;
+         width: 250px;
+         height: 240px;
+         background: rgba(45, 123, 227, 0.55);
+         border: 1px solid #246be6;
+         line-height: 120px;
+         text-align: center;
+         font-size: 1.2rem;
+         font-family: sans-serif;
+         font-weight: bold;
+         color: white;
+         box-sizing: border-box;
+         user-select: none;
+         backface-visibility: hidden;
+       }
+       .cube .front  { transform: translateZ(60px); background: #ee2eff;width: 250px;
+        height: 120px;}
+       /* .cube .back   { transform: rotateY(180deg) translateZ(60px); background: #db361d99;}
+       .cube .right  { transform: rotateY(90deg)  translateZ(60px); background: #00ffa399;}
+       .cube .left   { transform: rotateY(-0deg) translateZ(60px); background: #f7e600ad;}
+       .cube .top    { transform: rotateX(90deg)  translateZ(60px); background: #ff8a008a;}
+       .cube .bottom { transform: rotateX(-90deg) translateZ(60px); background: #e36bfa70;} */
+       /* @keyframes rotateCube {
+         from { transform: rotateX(-30deg) rotateY(-30deg);}
+         to   { transform: rotateX(-30deg) rotateY(330deg);}
+       } */
+       .cube .top{transform: rotateX(90deg)  translateZ(60px) translate(18px,150px);background-color:#db361d99;;}
+     </style>
+
+     
+  </body>
+</html>

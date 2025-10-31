@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D CSS Cube</title>
+    <script src=""></script>
+    <style id="cube-styles">
+     /* Paste this inside the <style id="cube-styles"> tag */
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    font-family: sans-serif;--p_size:100px
+}
+
+.scene {
+
+    /* Sets the camera distance/depth */
+    perspective: var(--p_size); 
+}
+
+.cube {
+    margin:calc(var(--p_size)/8);
+    width: calc(var(--p_size)/2);
+    height: calc(var(--p_size)/2);
+    position: relative;
+    /* Crucial: Makes children (faces) participate in the 3D space */
+    transform-style: preserve-3d;
+    /* transform: rotateX(-30deg) rotateY(45deg); Initial view */
+    /* transform: rotate(90deg); */
+    transition: transform 0.5s; /* Smooth rotation changes */
+}
+.cube:hover{transform: scaleX(1.1) scaleY(1.1);}
+
+.face {
+    position: absolute;
+    width: calc(var(--p_size)/2);;
+    height: calc(var(--p_size)/2);;
+    border: 0px solid #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    color: rgb(255, 255, 255);
+    opacity: 0.8;
+}
+
+/* Define Cube Size */
+/* const size = 100; */
+ /* Half the face size (200/2) */
+
+/* Position the Faces in 3D Space */
+.front {
+    background: #FF5733;
+    transform: translateZ(25px);
+}
+.back {
+    background: #33C7FF;
+    transform: rotateY(180deg) translateZ(calc(var(--p_size)/4));
+}
+.right {
+    background: #33FF7A;
+    transform: rotateY(90deg) translateZ(calc(var(--p_size)/4));
+}
+.left {
+    background: #FF33D1;
+    transform: rotateY(-90deg) translateZ(calc(var(--p_size)/4));
+}
+.top {
+    background: #FFDA33;
+    transform: rotateX(90deg) translateZ(calc(var(--p_size)/4));
+}
+.bottom {
+    background: #335EFF;
+    transform: rotateX(-90deg) translateZ(calc(var(--p_size)/4));
+}
+.contener{width:calc(var(--p_size)*3.2);height: auto;display: flex;flex-wrap: wrap;
+background-color: rgba(221, 148, 13, 0.76);justify-content: center;align-items: center;border:2vh solid rgba(41, 41, 255, 0.671);;border-radius: 1vw;}
+input{width: 280px;;height: 50px;background-color: grey}
+.front19{background:rgb(45, 107, 187);#04AA6D}
+    </style>
+</head>
+<body>
+    <!-- <input type="text" name="" id=""> -->
+
+    <div class="contener"> 
+    
+</div>
+    <script>
+    const contener=document.querySelector(".contener");
+    const btnIcon = [
+        "Del",
+        "%",
+        "cut",
+        "/",
+        7,
+        8,
+        9,
+        "*",
+        4,
+        5,
+        6,
+        "-",
+        1,
+        2,
+        3,
+        "+",
+        "00",
+        0,
+        ".",
+        "=",
+      ];
+      contener.innerHTML+=`<input type="text" name="" id="" placeholder=' '>`;
+      
+      btnIcon.forEach((i,index)=>{   
+        contener.innerHTML+=` <div class="scene">
+        <div class="cube" class="cube _${i} cube${index}">
+            <div class="face front front${index}">${i}</div>
+            <div class="face back"> </div>
+            <div class="face right"> </div>
+            <div class="face left"> </div>
+            <div class="face top"> </div>
+            <div class="face bottom"> </div>
+        </div>
+    </div>`
+    })
+
+
+
+
+    let input = document.querySelector("input");
+     
+       
+      let iv;
+      contener.addEventListener("click", (e) => {
+        if (
+          e.target.innerText != "Del" &&
+          e.target.innerText !== "cut" &&
+          e.target.innerText != "=" &&
+          e.target.getAttribute("class") != "container"
+        //   && input.value.substring(input.value.length-1,input.value.length)!=="+"
+        //   && input.value.substring(input.value.length-1,input.value.length)!=="-"
+        //   && input.value.substring(input.value.length-1,input.value.length)!=="*"
+        //   && input.value.substring(input.value.length-1,input.value.length)!=="/"
+        //   && input.value.substring(input.value.length-1,input.value.length)!=="%"
+        ) {
+
+
+
+       if(input.value.substring(input.value.length-1,input.value.length)=="+"){
+
+        e.target.disable=true
+       }
+
+
+
+
+
+           
+          input.value += e.target.innerText;
+          iv =`${input.value}`;
+          e.target.style.color=''
+        }
+        
+        
+        
+          //console.log(eval(input.value));
+        if (e.target.innerText == "=") {
+          iv = eval(input.value);
+          input.value=`   ${iv}`;
+           console.log("seven")
+          input.style.color='blue';
+          input.style.fontSize='16px'
+        } 
+        
+            
+            if(e.target.innerText==="cut"){
+            
+            input.value=`${input.value.substring(0,input.value.length-1)}`
+        }
+         
+
+
+
+        if(e.target.innerText=="Del"){input.value=""}
+
+
+      });
+      
+      
+    //contener.innerHTML+=``
+    </script>
+</body>
+</html>

@@ -1,0 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  body {
+    width: 100vw;
+    height: 100vh;
+    background: rgb(0, 0, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  /*   */
+   
+  .container {
+    transform: rotateX(90deg)  translateZ(60px) translate(18px,150px);background-color:#db361d99;;
+    display: flex;
+    flex-wrap: wrap;
+    width: 250px;justify-content: center;
+    align-items: center;
+    height: 400px;
+    background: rgba(182, 221, 235, 0.3175);
+    border: 1px solid red;
+     
+    
+  
+    /* border-top-color: red;
+    border-right-color: green;
+    border-bottom-color: blue;
+    border-left-color: yellow; */
+    
+    border-left-color: red;
+      border-right-color: red;
+      border-color: rgb(90, 90, 255);
+        border-left-color: red;
+    border-top-right-radius: 0%;
+    border-top-left-radius: 0%;
+    border-bottom-left-radius: 0%;
+    border-bottom-right-radius: 0%;
+    box-shadow: 10px 10px 5px 5px  rgba(0, 0, 255, 0.267);
+  }
+  
+  .button {
+    width:50px;
+    height: 30px;
+    font-size: 12px;
+    border: 0.2vw solid rgba(71, 74, 255, 0.534);
+    border-radius: 9px;
+    margin: 3px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:rgba(182, 221, 235, 0.3175);
+  }
+  inputf {
+    width: 80%;
+    height: 3.4vw;
+    margin: 2.2vw;
+    border: 3px solid white;
+    font-size: 1rem;
+    border-radius: 10vw;
+    background-color: transparent;
+  }
+  inputf:focus {
+    border-color: #ffffff; /* Sets the border color to orange */
+    outline: none; /* Often used to remove the default browser outline */
+    box-shadow: 0 0 5px rgb(255, 255, 255); /* Optional: Adds a subtle glow */
+  }
+  
+  div.button._19 {
+    background-color: rgba(4, 21, 253, 0.589);
+    font-size: 254%;
+  }
+  div.button._0:hover,
+  ._1:hover,
+  ._2:hover,
+  ._3:hover,
+  ._7:hover,
+  ._11:hover,
+  ._15:hover {
+    color: red;
+    background: rgb(173, 216, 230);
+  }
+  ._19 {
+    cursor: pointer;
+  }
+  .btn {
+    border: 4px solid pink;
+    border-radius: 1vw;
+  }
+  span {
+    font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+    margin-top: 3%;
+    font-size: xx-large;
+    text-transform: uppercase;
+    letter-spacing: 1.3vw;
+    color: rgba(32, 32, 218, 0.459);
+  }
+  /* responsiveness */
+/* ///////////// */
+
+
+
+   /* @media screen and (width<=700px) {
+      body{width: 100vw;height: 100vh; background: #d6e2e4; }
+      .container{
+          width:90vw ;height:70vh ;display: flex;justify-content: center;align-items: center;flex-wrap:wrap;justify-content: space-evenly;
+           border-top-right-radius: 10vw;
+    border-top-left-radius: 10vw;
+    border-bottom-left-radius: 10vw;
+    border-bottom-right-radius: 10vw;background: rgba(5, 97, 218, 0.349) 
+      }
+      
+      
+      input{
+          font-size: 7vw;margin: 0%;padding: 0%;font-weight: 600;width: 80vw;
+          height: 7vh;border: 1vw solid rgba(0, 17, 255, 0.438);border-radius: 5vw;margin-top: -3vw;
+      }
+      .button{
+           width:17vw; 
+    height: 15.9vw;
+    font-size: 6vw;
+    border: 0.2vw solid rgba(71, 74, 255, 0.534);
+    border-radius: 9vw;
+    margin: 0.6vw;
+      }
+      
+       
+  }  
+  /* responsive */
+  /* @media screen and (min-width> 670px) and (max-width<800px) { 
+   body {
+      width: 100vw;
+      min-height: 100vh;
+      background: #cfe2ff;
+    }
+    .container {
+      width: 40vw;
+      height: 70vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      justify-content: center;
+      border-radius: 5vw;
+      background: rgba(5, 97, 218, 0.2);
+    }
+   
+    input {
+      font-size: 2vw;
+      text-align: left;
+      margin-top:0px;
+      padding-left: 30px;
+      font-weight: 600;
+      width: 70vw;
+      height: 6vh;
+      transform: translateY(0px);
+      border: 0.6vw solid rgba(0, 17, 255, 0.27);
+      border-radius: 3vw;
+      margin-top: -1vw;
+    } 
+     .button {
+      width: 8vw;
+      height: 8vw;
+border-radius: 50%;
+      font-size: 2.6vw;
+      border: 1px solid rgba(255, 255, 255, 0.568);
+      border-radius: 4vw;
+      margin-left: 0.4vw;
+    } 
+  }  */
+
+
+  /* @media screen and (width> 670px) and (width<1200px) { 
+    body {
+       width: 100vw;
+       min-height: 100vh;
+       background: #cfe2ff;
+     }
+     .container {
+        width: 40vw;
+        height: 70vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        justify-content: center;
+        border-radius: 5vw;
+        background: rgba(5, 97, 218, 0.2);
+      }} */
